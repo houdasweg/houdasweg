@@ -1,16 +1,19 @@
-## Hi there 👋
+## Hi 👋 I'm Houda
 
-<!--
-**houdasweg/houdasweg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Master's student in Computer Science  
+💻 Interested in Web Development / design & Data Science / AI  
+🚀 Always learning and building projects
 
-Here are some ideas to get you started:
+## 🛠️ Skills
+- Languages: HTML, CSS, JavaScript, Python, PHP
+- Frameworks: Laravel, Node.js (learning), React (learning)
+- Databases: MySQL, SQLite
+- Tools: Git, GitHub, figma
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📚 Currently Learning
+- React
+- Machine Learning
+- Clean Code & Git best practices
+
+## 📫 Contact
+- GitHub: https://github.com/houdasweg
